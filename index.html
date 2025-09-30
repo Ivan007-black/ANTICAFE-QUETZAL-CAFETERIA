@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anticafé Quetzal - Coworking & Café</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cambiando navegación para hacer esta página el inicio -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand animated-logo" href="#">
+                <i class="fas fa-coffee"></i> Anticafé Quetzal
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Pantalla_principal2.html">Ubicación</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Menus_de_la_cafeteria.html">Menú</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Agregando carrusel reducido de la página principal -->
+    <section class="hero-section">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="hero-slide" style="background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);">
+                        <div class="hero-content">
+                            <h1 class="hero-title">Bienvenido a Anticafé Quetzal</h1>
+                            <p class="hero-subtitle">Tu espacio ideal para trabajar, estudiar y relajarte</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-slide" style="background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);">
+                        <div class="hero-content">
+                            <h1 class="hero-title">Coworking Premium</h1>
+                            <p class="hero-subtitle">WiFi gratuito, ambiente acogedor y productivo</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-slide" style="background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);">
+                        <div class="hero-content">
+                            <h1 class="hero-title">Café de Calidad</h1>
+                            <p class="hero-subtitle">Las mejores bebidas para acompañar tu día</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agregando sección de servicios y precios de la página principal -->
+    <section class="services-section py-5">
+        <div class="container">
+            <h2 class="text-center section-title mb-5">¿Qué Ofrecemos?</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <h4>Coworking</h4>
+                        <p>Espacios cómodos y productivos para trabajar</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                        <h4>WiFi Gratuito</h4>
+                        <p>Internet de alta velocidad sin costo adicional</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h4>Biblioteca</h4>
+                        <p>Amplia selección de libros para tu entretenimiento</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-chess"></i>
+                        </div>
+                        <h4>Juegos de Mesa</h4>
+                        <p>Diversión garantizada en tus momentos de descanso</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-coffee"></i>
+                        </div>
+                        <h4>Bebidas de Cortesía</h4>
+                        <p>Disfruta de nuestras deliciosas bebidas incluidas</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-door-closed"></i>
+                        </div>
+                        <h4>Salas Privadas</h4>
+                        <p>Espacios exclusivos para estudiar o trabajar en grupo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agregando tabla de precios -->
+    <section class="pricing-section py-5">
+        <div class="container">
+            <h2 class="text-center section-title mb-5">Nuestras Tarifas</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Tarifas por Tiempo</h3>
+                            <p>Ingreso libre de alimentos</p>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table pricing-table">
+                                <thead>
+                                    <tr>
+                                        <th>Tiempo</th>
+                                        <th>Precio</th>
+                                        <th>Beneficios</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>1 Hora</strong></td>
+                                        <td><span class="price">5 Bs</span></td>
+                                        <td>WiFi + Bebida de cortesía</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>2 Horas</strong></td>
+                                        <td><span class="price">10 Bs</span></td>
+                                        <td>WiFi + Bebida + Snack</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>3 Horas</strong></td>
+                                        <td><span class="price">12 Bs</span></td>
+                                        <td>WiFi + Bebida + Acceso completo</td>
+                                    </tr>
+                                    <tr class="featured-row">
+                                        <td><strong>4 Horas</strong></td>
+                                        <td><span class="price">16 Bs</span></td>
+                                        <td>Paquete completo + Sala privada</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section py-5">
+        <div class="container-fluid">
+            <div class="row">
+                <!-- Sidebar Cards Left -->
+                <div class="col-lg-2 d-none d-lg-block">
+                    <div class="sidebar-cards">
+                        <div class="side-card mb-4">
+                            <div class="card-icon">
+                                <i class="fas fa-wifi"></i>
+                            </div>
+                            <h6>WiFi Gratis</h6>
+                            <p>Internet de alta velocidad</p>
+                        </div>
+                        <div class="side-card mb-4">
+                            <div class="card-icon">
+                                <i class="fas fa-plug"></i>
+                            </div>
+                            <h6>Enchufes</h6>
+                            <p>En cada mesa</p>
+                        </div>
+                        <div class="side-card mb-4">
+                            <div class="card-icon">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                            <h6>Juegos</h6>
+                            <p>Mesa y videojuegos</p>
+                        </div>
+                        <div class="side-card mb-4">
+                            <div class="card-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <h6>Biblioteca</h6>
+                            <p>Libros disponibles</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Content -->
+                <div class="col-lg-8">
+                    <div class="container">
+                        <!-- Photos Section -->
+                        <div class="row mb-5">
+                            <div class="col-12">
+                                <h2 class="section-title text-center mb-4">
+                                    <i class="fas fa-camera"></i> Nuestras Fotos
+                                </h2>
+                            </div>
+                        </div>
+                        <div class="row g-4 mb-5">
+                            <div class="col-md-6 col-lg-4">
+                                <div class="gallery-item photo-item" data-bs-toggle="modal" data-bs-target="#imageModal" data-image="/placeholder.svg?height=600&width=800" data-title="Interior Acogedor" data-description="Ambiente cálido y confortable">
+                                    <img src="IMAGENES/FOTO9.jpg"height="300"width="400" alt="Interior del café" class="img-fluid">
+                                    <div class="gallery-overlay">
+                                        <h5>Interior Acogedor</h5>
+                                        <p>Ambiente cálido y confortable</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="gallery-item photo-item" data-bs-toggle="modal" data-bs-target="#imageModal" data-image="/placeholder.svg?height=600&width=800" data-title="Zona de Coworking" data-description="Espacios perfectos para trabajar">
+                                    <img src="IMAGENES/FOTO2.jpg"height="300"width="400"alt="Espacio de coworking" class="img-fluid">
+                                    <div class="gallery-overlay">
+                                        <h5>Zona de Coworking</h5>
+                                        <p>Espacios perfectos para trabajar</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="gallery-item photo-item" data-bs-toggle="modal" data-bs-target="#imageModal" data-image="/placeholder.svg?height=600&width=800" data-title="Salas Privadas" data-description="Espacios exclusivos para estudiar">
+                                    <img src="IMAGENES/FOTO3.jpg"height="300"width="400" alt="Sala privada" class="img-fluid">
+                                    <div class="gallery-overlay">
+                                        <h5>Salas Privadas</h5>
+                                        <p>Espacios exclusivos para estudiar</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="gallery-item photo-item" data-bs-toggle="modal" data-bs-target="#imageModal" data-image="/placeholder.svg?height=600&width=800" data-title="Barra de Café" data-description="Las mejores bebidas preparadas">
+                                    <img src="IMAGENES/FOTO4.jpg"height="300"width="400" alt="Barra de café" class="img-fluid">
+                                    <div class="gallery-overlay">
+                                        <h5>Barra de Jugos</h5>
+                                        <p>Las mejores bebidas preparadas</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="gallery-item photo-item" data-bs-toggle="modal" data-bs-target="#imageModal" data-image="/placeholder.svg?height=600&width=800" data-title="Área de Juegos" data-description="Diversión con juegos de mesa">
+                                    <img src="IMAGENES/FOTO5.jpg"height="300"width="400"alt="Área de juegos" class="img-fluid">
+                                    <div class="gallery-overlay">
+                                        <h5>Área de Juegos</h5>
+                                        <p>Diversión con juegos de mesa</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="gallery-item photo-item" data-bs-toggle="modal" data-bs-target="#imageModal" data-image="/placeholder.svg?height=600&width=800" data-title="Biblioteca" data-description="Rincón de lectura tranquilo">
+                                    <img src="IMAGENES/FOTO6.jpg"height="300"width="400" alt="Biblioteca" class="img-fluid">
+                                    <div class="gallery-overlay">
+                                        <h5>Biblioteca</h5>
+                                        <p>Rincón de lectura tranquilo</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Videos Section -->
+                        <div class="row mb-5">
+                            <div class="col-12">
+                                <h2 class="section-title text-center mb-4">
+                                    <i class="fas fa-video"></i> Nuestros Videos
+                                </h2>
+                            </div>
+                        </div>
+                        <div class="row g-4">
+                            <div class="col-md-6 col-lg-4">
+                                <div class="gallery-item video-item" data-bs-toggle="modal" data-bs-target="#videoModal" data-video="VIDEO/VIDEO1.mp4" data-title="PRIMER VIDEO " data-description="">
+                                    <div class="video-placeholder">
+                                        
+                                        <div class="play-overlay">
+                                            <i class="fas fa-play-circle play-button"></i>
+                                        </div>
+                                        <div class="video-info">
+                                            <h5>PRIMER VIDEO DE TIK TOK</h5>
+                                            <p></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="gallery-item video-item" data-bs-toggle="modal" data-bs-target="#videoModal" data-video="VIDEO/VIDEO2.mp4"data-title="SEGUNDO VIDEO" data-description="">
+                                    <div class="video-placeholder">
+                                       
+                                        <div class="play-overlay">
+                                            <i class="fas fa-play-circle play-button"></i>
+                                        </div>
+                                        <div class="video-info">
+                                            <h5>SEGUNDO VIDEO DE TIK TOK</h5>
+                                            <p></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="gallery-item video-item" data-bs-toggle="modal" data-bs-target="#videoModal" data-video="VIDEO/VIDEO3.mp4" data-title="TERCER VIDEO" data-description="">
+                                    <div class="video-placeholder">
+                                       
+                                        <div class="play-overlay">
+                                            <i class="fas fa-play-circle play-button"></i>
+                                        </div>
+                                        <div class="video-info">
+                                            <h5>TERCER VIDEO DE TIK TOK </h5>
+                                            <p></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="gallery-item video-item" data-bs-toggle="modal" data-bs-target="#videoModal" data-video="VIDEO/VIDEO4.mp4" data-title="CUARTO VIDEO" data-description="">
+                                    <div class="video-placeholder">
+                                        
+                                        <div class="play-overlay">
+                                            <i class="fas fa-play-circle play-button"></i>
+                                        </div>
+                                        <div class="video-info">
+                                            <h5>CUARTO VIDEO DE TIK TOK </h5>
+                                            <p></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="gallery-item video-item" data-bs-toggle="modal" data-bs-target="#videoModal" data-video="VIDEO/VIDEO5.mp4"data-title="QUINTO VIDEO" data-description="">
+                                    <div class="video-placeholder">
+                                       
+                                        <div class="play-overlay">
+                                            <i class="fas fa-play-circle play-button"></i>
+                                        </div>
+                                        <div class="video-info">
+                                            <h5>QUINTO VIDEO DE TIK TOK</h5>
+                                            <p></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="gallery-item video-item" data-bs-toggle="modal" data-bs-target="#videoModal" data-video="VIDEO/VIDEO.mp4" data-title="SEXTO VIDEO" data-description="">
+                                    <div class="video-placeholder">
+                                       
+                                        <div class="play-overlay">
+                                            <i class="fas fa-play-circle play-button"></i>
+                                        </div>
+                                        <div class="video-info">
+                                            <h5>SEXTO VIDEO DE TIK TOK </h5>
+                                            <p></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar Cards Right -->
+                <div class="col-lg-2 d-none d-lg-block">
+                    <div class="sidebar-cards">
+                        <div class="side-card mb-4">
+                            <div class="card-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <h6>24/7</h6>
+                            <p>Abierto las 24 horas</p>
+                        </div>
+                        <div class="side-card mb-4">
+                            <div class="card-icon">
+                                <i class="fas fa-coffee"></i>
+                            </div>
+                            <h6>Café Premium</h6>
+                            <p>Granos seleccionados</p>
+                        </div>
+                        <div class="side-card mb-4">
+                            <div class="card-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h6>Comunidad</h6>
+                            <p>Networking y eventos</p>
+                        </div>
+                        <div class="side-card mb-4">
+                            <div class="card-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h6>Seguridad</h6>
+                            <p>Ambiente seguro</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <h4><i class="fas fa-coffee"></i> Anticafé Quetzal</h4>
+                        <p>Tu espacio ideal para trabajar, estudiar y disfrutar del mejor café.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-links">
+                        <h5>Enlaces Rápidos</h5>
+                        <ul>
+                            <li><a href="Fotos_videos2.html">Inicio</a></li>
+                            <li><a href="Pantalla_principal2.html">Ubicación</a></li>
+                            <li><a href="Menus_de_la_cafeteria.html">Menú</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-social">
+                        <h5>Síguenos</h5>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/p/Anticaf%C3%A9-Quetzal-61550611547478/" target="_blank">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="https://www.instagram.com/anticafequetzal/" target="_blank">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.tiktok.com/@anticafequetzal" target="_blank">
+                                <i class="fab fa-tiktok"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Anticafé Quetzal. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Image Modal -->
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content bg-transparent border-0">
+                <!-- Botón de cierre visible con estilo dorado -->
+                <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close">
+                    <i class="fas fa-times"></i>
+                </button>
+                <div class="modal-body text-center p-0">
+                    <img id="modalImage" src="/placeholder.svg" alt="" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="videoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content bg-dark">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title text-white" id="videoModalLabel">Video</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <div class="ratio ratio-16x9">
+                        <iframe id="modalVideo" src="/placeholder.svg" title="Video" allowfullscreen></iframe>
+                    </div>
+                    <div class="p-3 text-white">
+                        <h5 id="modalVideoTitle"></h5>
+                        <p id="modalVideoDescription"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main2.js"></script>
+</body>
+</html>

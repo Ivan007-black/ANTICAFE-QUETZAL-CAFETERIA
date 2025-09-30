@@ -1,0 +1,782 @@
+/* Import base styles */
+@import url("Pantalla_principal2.css");
+
+/* Adding beautiful page background */
+body {
+  background: linear-gradient(135deg, #3e2723 0%, #5d4037 25%, #8b4513 50%, #a0522d 75%, #4e342e 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* Hero Section with Reduced Carousel */
+.hero-section {
+  height: 50vh; /* Reduced from 100vh */
+  position: relative;
+  overflow: hidden;
+  /* Much stronger background gradient for better contrast */
+  background: linear-gradient(135deg, #2e1a0f 0%, #5d2f1a 30%, #8b4513 60%, #a0522d 100%);
+}
+
+.hero-slide {
+  height: 50vh; /* Reduced from 100vh */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  /* Much darker overlay for maximum contrast */
+  background: linear-gradient(
+    135deg,
+    rgba(46, 26, 15, 0.9) 0%,
+    rgba(93, 47, 26, 0.8) 30%,
+    rgba(139, 69, 19, 0.7) 60%,
+    rgba(160, 82, 45, 0.9) 100%
+  );
+}
+
+.hero-slide::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("/placeholder.svg?height=600&width=1200") center / cover;
+  opacity: 0.3;
+  z-index: 1;
+}
+
+.hero-content {
+  text-align: center;
+  color: white;
+  z-index: 2;
+  position: relative;
+  animation: fadeInUp 1s ease-out;
+  /* Much darker background with stronger contrast */
+  background: rgba(46, 26, 15, 0.9);
+  padding: 2rem 3rem;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  border: 3px solid rgba(255, 215, 0, 0.6);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.hero-title {
+  font-size: 3rem; /* Reduced from 4rem */
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+  animation: slideInDown 1s ease-out;
+  /* Bright golden color for maximum contrast */
+  color: #ffd700;
+}
+
+.hero-subtitle {
+  font-size: 1.3rem; /* Reduced from 1.5rem */
+  font-weight: 300;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  animation: slideInUp 1s ease-out 0.3s both;
+  /* Bright cream color for better visibility */
+  color: #fff8dc;
+}
+
+/* Gallery Hero */
+.gallery-hero {
+  height: 60vh;
+  background: linear-gradient(135deg, #2e1a0f 0%, #5d2f1a 30%, #8b4513 60%, #a0522d 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("/placeholder.svg?height=800&width=1200") center / cover;
+  opacity: 0.3;
+  z-index: 1;
+}
+
+.gallery-hero .hero-content {
+  z-index: 2;
+  text-align: center;
+  color: white;
+}
+
+.gallery-hero .hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  animation: slideInDown 1s ease-out;
+}
+
+.gallery-hero .hero-subtitle {
+  font-size: 1.3rem;
+  font-weight: 300;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  animation: slideInUp 1s ease-out 0.3s both;
+}
+
+/* Gallery Section */
+.gallery-section {
+  background: linear-gradient(135deg, #3e2723 0%, #5d4037 30%, #8b4513 60%, #a0522d 100%); /* Enhanced contrast */
+  min-height: 100vh;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(139, 69, 19, 0.2);
+  transition: all 0.4s ease;
+  height: 300px;
+  background: white;
+  animation: fadeInUp 0.6s ease-out;
+  animation-fill-mode: both;
+  cursor: pointer;
+}
+
+.gallery-item:hover {
+  transform: translateY(-15px) scale(1.05);
+  box-shadow: 0 25px 50px rgba(139, 69, 19, 0.3);
+}
+
+.gallery-item:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.gallery-item:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.gallery-item:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.gallery-item:nth-child(4) {
+  animation-delay: 0.4s;
+}
+.gallery-item:nth-child(5) {
+  animation-delay: 0.5s;
+}
+.gallery-item:nth-child(6) {
+  animation-delay: 0.6s;
+}
+
+/* Photo Items */
+.photo-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.4s ease;
+}
+
+.photo-item:hover img {
+  transform: scale(1.1);
+}
+
+.gallery-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(139, 69, 19, 0.9));
+  color: white;
+  padding: 2rem 1.5rem 1.5rem;
+  transform: translateY(100%);
+  transition: all 0.4s ease;
+}
+
+.gallery-item:hover .gallery-overlay {
+  transform: translateY(0);
+}
+
+.gallery-overlay h5 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.gallery-overlay p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* Video Items */
+.video-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #8b4513, #cd853f);
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.video-placeholder {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.video-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.4s ease;
+}
+
+.video-item:hover .video-placeholder img {
+  transform: scale(1.1);
+}
+
+.play-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+  transition: all 0.4s ease;
+}
+
+.play-button {
+  font-size: 4rem;
+  color: rgba(255, 228, 181, 0.9);
+  transition: all 0.4s ease;
+  transform-origin: center;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.video-item:hover .play-button {
+  transform: rotate(360deg) scale(1.3);
+  color: white !important;
+  text-shadow: 2px 2px 12px rgba(0, 0, 0, 0.8);
+}
+
+.video-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(139, 69, 19, 0.9));
+  color: white;
+  padding: 2rem 1.5rem 1.5rem;
+  transform: translateY(100%);
+  transition: all 0.4s ease;
+  z-index: 2;
+}
+
+.video-item:hover .video-info {
+  transform: translateY(0);
+}
+
+.video-info h5 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #ffe4b5;
+}
+
+.video-info p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+  margin: 0;
+  color: #f5deb3;
+}
+
+/* Sidebar Cards */
+.sidebar-cards {
+  position: sticky;
+  top: 120px;
+  padding: 1rem 0;
+}
+
+.side-card {
+  background: linear-gradient(135deg, #f5deb3 0%, #deb887 100%);
+  border-radius: 15px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(139, 69, 19, 0.15);
+  transition: all 0.3s ease;
+  border: 2px solid #cd853f;
+  position: relative;
+  overflow: hidden;
+  animation: slideInLeft 0.6s ease-out;
+  animation-fill-mode: both;
+}
+
+.side-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(205, 133, 63, 0.2), transparent);
+  transition: left 0.5s ease;
+}
+
+.side-card:hover::before {
+  left: 100%;
+}
+
+.side-card:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 15px 35px rgba(139, 69, 19, 0.25);
+  border-color: #8b4513;
+  background: linear-gradient(135deg, #ffe4b5 0%, #f5deb3 100%);
+}
+
+.side-card .card-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #cd853f, #d2691e);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  transition: all 0.3s ease;
+}
+
+.side-card:hover .card-icon {
+  transform: rotate(360deg) scale(1.1);
+}
+
+.side-card .card-icon i {
+  font-size: 1.5rem;
+  color: white;
+}
+
+.side-card h6 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #8b4513;
+  margin-bottom: 0.5rem;
+}
+
+.side-card p {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Section Titles with Icons */
+.section-title {
+  color: #ffd700 !important;
+  font-weight: 800 !important;
+  font-size: 2.8rem !important;
+  text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.9) !important;
+  opacity: 1 !important;
+  margin-bottom: 2rem !important;
+  background: linear-gradient(135deg, #ffd700, #ffed4e) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
+
+.section-title i {
+  margin-right: 1rem;
+  color: #ffd700 !important;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.9);
+  -webkit-text-fill-color: #ffd700 !important;
+}
+
+/* Services Section Styles */
+.services-section {
+  background: linear-gradient(135deg, #2e1a0f 0%, #5d2f1a 30%, #8b4513 60%, #a0522d 100%); /* Much stronger contrast */
+  color: white;
+}
+
+.services-section .section-title {
+  color: #ffe4b5;
+}
+
+.service-card {
+  background: linear-gradient(135deg, #f5deb3 0%, #deb887 100%);
+  padding: 2rem;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(139, 69, 19, 0.3);
+  transition: all 0.3s ease;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  border: 2px solid #cd853f;
+}
+
+.service-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 25px 50px rgba(139, 69, 19, 0.4);
+  background: linear-gradient(135deg, #ffe4b5 0%, #f5deb3 100%);
+}
+
+.service-card .service-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #8b4513, #cd853f);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover .service-icon {
+  transform: rotate(360deg) scale(1.1);
+}
+
+.service-card .service-icon i {
+  font-size: 2rem;
+  color: white;
+}
+
+.service-card h4 {
+  color: #5d4037;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.service-card p {
+  color: #8b4513;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Pricing Section Styles */
+.pricing-section {
+  background: linear-gradient(135deg, #3e2723 0%, #5d4037 30%, #8b4513 60%, #a0522d 100%); /* Enhanced contrast */
+  color: white;
+}
+
+.pricing-section .section-title {
+  color: #ffe4b5;
+}
+
+.pricing-card {
+  background: linear-gradient(135deg, #f5deb3 0%, #deb887 100%);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(139, 69, 19, 0.3);
+  animation: pulse 2s ease-in-out infinite alternate;
+  border: 3px solid #cd853f;
+}
+
+.pricing-header {
+  background: linear-gradient(135deg, #8b4513, #cd853f);
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+.pricing-header h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.pricing-header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.pricing-table {
+  background: transparent;
+  margin: 0;
+}
+
+.pricing-table thead th {
+  background: linear-gradient(135deg, #a0522d, #8b4513);
+  color: white;
+  font-weight: 600;
+  padding: 1rem;
+  border: none;
+  text-align: center;
+}
+
+.pricing-table tbody td {
+  padding: 1.2rem;
+  border: none;
+  text-align: center;
+  color: #5d4037;
+  font-weight: 500;
+  background: rgba(245, 222, 179, 0.3);
+}
+
+.pricing-table tbody tr:nth-child(even) td {
+  background: rgba(222, 184, 135, 0.3);
+}
+
+.featured-row td {
+  background: rgba(205, 133, 63, 0.2) !important;
+  font-weight: 600;
+  color: #5d4037 !important;
+}
+
+.price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #8b4513;
+}
+
+/* Modal Styles - Adding specific styles for image modal to remove black background */
+#imageModal .modal-content {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Hiding the close button completely to remove the white circle */
+#imageModal .btn-close {
+  display: none !important;
+}
+
+/* Adding custom close button with golden café theme */
+.btn-close-custom {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #ffd700, #ffed4e);
+  border: 3px solid #8b4513;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1060;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5), 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+.btn-close-custom:hover {
+  transform: scale(1.15) rotate(90deg);
+  background: linear-gradient(135deg, #ffed4e, #ffd700);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7), 0 0 30px rgba(255, 215, 0, 0.6);
+  border-color: #cd853f;
+}
+
+.btn-close-custom i {
+  font-size: 1.5rem;
+  color: #8b4513;
+  transition: all 0.3s ease;
+}
+
+.btn-close-custom:hover i {
+  color: #5d4037;
+  transform: scale(1.1);
+}
+
+#imageModal .modal-dialog {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: calc(100vh - 3.5rem) !important;
+  margin: 1.75rem auto !important;
+  max-width: 90vw !important;
+}
+
+#imageModal .modal-body {
+  background: transparent !important;
+  padding: 0 !important;
+  border: none !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  height: auto !important;
+}
+
+#imageModal #modalImage {
+  max-width: 90vw !important;
+  max-height: 90vh !important;
+  width: auto !important;
+  height: auto !important;
+  border-radius: 15px !important;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8) !important;
+  object-fit: contain !important;
+  display: block !important;
+  margin: 0 auto !important;
+  /* Adding elegant golden border to match café aesthetic */
+  border: 5px solid #ffd700 !important;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8), 0 0 30px rgba(255, 215, 0, 0.5) !important;
+}
+
+/* Video Modal Styles - Improving video modal appearance and functionality */
+#videoModal .modal-content {
+  background: rgba(0, 0, 0, 0.9) !important;
+  border: 2px solid #ffd700 !important;
+  border-radius: 15px !important;
+  max-width: 50vw !important;
+  margin: 0 auto !important;
+}
+
+#videoModal .modal-dialog {
+  max-width: 50vw !important;
+}
+
+#videoModal .modal-header {
+  background: linear-gradient(135deg, #8b4513, #cd853f) !important;
+  border-bottom: 2px solid #ffd700 !important;
+  border-radius: 15px 15px 0 0 !important;
+}
+
+#videoModal .modal-title {
+  color: #ffd700 !important;
+  font-weight: 700 !important;
+  font-size: 1.5rem !important;
+}
+
+#videoModal .btn-close {
+  background: rgba(255, 0, 0, 0.8) !important;
+  border-radius: 50% !important;
+  opacity: 1 !important;
+}
+
+#videoModal .modal-body {
+  padding: 0 !important;
+}
+
+#videoModal .ratio {
+  border-radius: 0 0 15px 15px !important;
+  overflow: hidden !important;
+}
+
+#videoModal iframe,
+#videoModal video {
+  width: 100% !important;
+  height: 100% !important;
+  border: none !important;
+}
+
+#videoModal .p-3 {
+  background: linear-gradient(135deg, #5d4037, #8b4513) !important;
+  border-radius: 0 0 15px 15px !important;
+}
+
+#videoModal .p-3 h5 {
+  color: #ffe4b5 !important;
+  font-weight: 600 !important;
+  margin-bottom: 0.5rem !important;
+}
+
+#videoModal .p-3 p {
+  color: #f5deb3 !important;
+  margin: 0 !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .gallery-hero .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .gallery-hero .hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .gallery-item {
+    height: 250px;
+    margin-bottom: 2rem;
+  }
+
+  .video-placeholder i {
+    font-size: 3rem;
+  }
+
+  .video-placeholder h5 {
+    font-size: 1.1rem;
+  }
+
+  #imageModal #modalImage {
+    max-width: 95vw !important;
+    max-height: 80vh !important;
+  }
+
+  #imageModal .modal-title {
+    font-size: 1.4rem !important;
+  }
+
+  #videoModal .modal-content,
+  #videoModal .modal-dialog {
+    max-width: 90vw !important;
+  }
+
+  /* Making close button smaller on mobile */
+  .btn-close-custom {
+    width: 40px;
+    height: 40px;
+    top: 10px;
+    right: 10px;
+  }
+
+  .btn-close-custom i {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .gallery-hero .hero-title {
+    font-size: 2rem;
+  }
+
+  .gallery-item {
+    height: 200px;
+  }
+
+  .gallery-overlay {
+    padding: 1.5rem 1rem 1rem;
+  }
+
+  .video-placeholder {
+    padding: 1.5rem;
+  }
+
+  #imageModal .modal-title {
+    font-size: 1.2rem !important;
+  }
+
+  #videoModal .modal-content,
+  #videoModal .modal-dialog {
+    max-width: 95vw !important;
+  }
+}
+
+/* Responsive Design for Sidebar Cards */
+@media (max-width: 1199px) {
+  .sidebar-cards {
+    display: none;
+  }
+}
+
+@media (min-width: 1200px) {
+  .side-card {
+    margin-bottom: 1.5rem;
+  }
+
+  .side-card:last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* Ensure modal backdrop doesn't block interaction after closing */
+.modal-backdrop {
+  transition: opacity 0.15s linear !important;
+}
+
+.modal-backdrop.show {
+  opacity: 0.5 !important;
+}
